@@ -1,0 +1,10 @@
+flask==2.3.3
+opencv-python==4.8.1.78
+numpy==1.24.3
+pillow==10.0.1
+paddleocr==2.7.0.3
+paddlepaddle==2.5.2
+doclayout-yolo==0.0.2
+ultralytics==8.0.200
+requests==2.31.0
+werkzeug==2.3.7
